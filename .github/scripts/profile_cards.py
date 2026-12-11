@@ -252,11 +252,11 @@ def trophies_card(days, repo_count: int) -> str:
     w, h = 880, 175
     total = sum(c for _, _, c in days)
     items = [
-        ("PLAY STORE", "Rescuen Live", "Production Android"),
+        ("PLAY STORE", "RESCUEN Live", "Production Android"),
         ("FULL-STACK", f"{repo_count}+ Repositories", "Web · Mobile · TV"),
         ("SECURITY R&D", "Fortress UPI", "StrongBox · BLE/NFC"),
         ("AGENTIC AI", "Bedrock & Gemini", "Multi-Agent Systems"),
-        ("VERIFIED", "17 Credentials", "Oracle · Wipro · IBM"),
+        ("VERIFIED", "16 Credentials", "Oracle · Wipro · IBM"),
         ("CONSISTENCY", f"{total}+ Commits", "Active Builder"),
     ]
     body = [label(32, 42, "ENGINEERING MILESTONES  ·  VERIFIED HONORS")]

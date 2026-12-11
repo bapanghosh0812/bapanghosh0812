@@ -15,7 +15,7 @@
   <rect x="36.0" y="58" width="128.0" height="94" rx="3" fill="#0E0E12" stroke="#D4AF37" stroke-opacity=".38"/>
   <polygon points="100.0,70 106.0,76 100.0,82 94.0,76" fill="url(#gold)"/>
   <text x="100.0" y="100" fill="#D4AF37" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="1.6" text-anchor="middle">PLAY STORE</text>
-  <text x="100.0" y="120" fill="#EFE8D6" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="600" text-anchor="middle">Rescuen Live</text>
+  <text x="100.0" y="120" fill="#EFE8D6" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="600" text-anchor="middle">RESCUEN Live</text>
   <text x="100.0" y="138" fill="#9C9482" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" text-anchor="middle">Production Android</text>
   <rect x="172.0" y="58" width="128.0" height="94" rx="3" fill="#0E0E12" stroke="#D4AF37" stroke-opacity=".38"/>
   <polygon points="236.0,70 242.0,76 236.0,82 230.0,76" fill="url(#gold)"/>
@@ -35,7 +35,7 @@
   <rect x="580.0" y="58" width="128.0" height="94" rx="3" fill="#0E0E12" stroke="#D4AF37" stroke-opacity=".38"/>
   <polygon points="644.0,70 650.0,76 644.0,82 638.0,76" fill="url(#gold)"/>
   <text x="644.0" y="100" fill="#D4AF37" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="1.6" text-anchor="middle">VERIFIED</text>
-  <text x="644.0" y="120" fill="#EFE8D6" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="600" text-anchor="middle">17 Credentials</text>
+  <text x="644.0" y="120" fill="#EFE8D6" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="600" text-anchor="middle">16 Credentials</text>
   <text x="644.0" y="138" fill="#9C9482" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" text-anchor="middle">Oracle · Wipro · IBM</text>
   <rect x="716.0" y="58" width="128.0" height="94" rx="3" fill="#0E0E12" stroke="#D4AF37" stroke-opacity=".38"/>
   <polygon points="780.0,70 786.0,76 780.0,82 774.0,76" fill="url(#gold)"/>
